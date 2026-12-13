@@ -1,6 +1,6 @@
 # HimShield — Landslide Susceptibility Analytics
 
-HimShield is a BCA project for exploring landslide susceptibility in Uttarakhand, India. Its Streamlit dashboard brings together three trained models—Support Vector Machine (SVM), Random Forest (RF) and XGBoost—with susceptibility maps, saved RF SHAP explanations and manual terrain-condition assessment. It is intended for academic study and demonstration. Its scores do not establish whether a location is safe.
+HimShield is used for exploring landslide susceptibility in Uttarakhand, India. Its Streamlit dashboard brings together three trained models—Support Vector Machine (SVM), Random Forest (RF) and XGBoost—with susceptibility maps, saved RF SHAP explanations and manual terrain-condition assessment. It is intended for academic study and demonstration. Its scores do not establish whether a location is safe.
 
 Phase 3 development is on `codex/phase3-integration`; `main` retains Phase 2. The separate Phase 2 handoff is a demonstration package. Development continues in this repository.
 
