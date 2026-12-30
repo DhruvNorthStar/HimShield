@@ -81,6 +81,16 @@ The real dataset has 15,189 rows before preprocessing and 15,169 eligible rows a
 
 These values come from `models/metadata.json`. ROC-AUC measures ranking, while accuracy measures correct classifications at a threshold. The saved bootstrap comparison gives RF minus SVM a mean AUC gap of +1.99 percentage points, with a 95% interval of +1.57 to +2.42. XGBoost minus RF is +0.12 percentage points, with an interval of −0.05 to +0.30. That interval does not establish superiority or equivalence; both intervals describe this random test set.
 
+### Saved statistical figures
+
+Tracked aggregate evaluation and explainability plots from the original random held-out benchmark (no map vectors or point-level coordinates):
+
+| ROC Curves | Confusion Matrices |
+| :---: | :---: |
+| ![ROC Curve Comparison](outputs/figures/roc_comparison.png) | ![Confusion Matrices](outputs/figures/confusion_matrices.png) |
+
+![Aggregate Random Forest SHAP Feature Importance](outputs/figures/shap/shap_bar.png)
+
 ## Separate spatial-validation results
 
 The returned experiment was independently verified on 24 October 2026: all 30 model/fold jobs and 480 completed planned fits were accounted for. It uses five outer folds, 10 km spatial blocks, a 2 km outer spatial exclusion buffer and three buffered spatial inner folds. The random-group control has no outer buffer; both protocols use the same buffered inner-fold policy. All three models share memberships within each protocol.
